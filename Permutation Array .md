@@ -19,8 +19,8 @@ The task is to return the maximum size among all such sets.
 ```
 /*
 program that removes all nodes from a linked list whose value matches a given integer (val) and returns the new head of the modified linked list.
-Developed by: Akash M
-RegisterNumber: 212224230013
+Developed by: Hari Nivedhan P
+RegisterNumber: 212224220031
 
 */
 import java.util.Scanner;
